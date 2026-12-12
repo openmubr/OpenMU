@@ -209,7 +209,7 @@ public class TradeEndedPlugInTests
         public ValueTask TradeEndedAsync(TradeEndedArgs args)
         {
             this.Calls++;
-            throw new InvalidOperationException("Expected failure of the test plugin.");
+            throw new InvalidOperationException($"Expected failure of the test plug-in, trade result: {args.Result}.");
         }
     }
 }
