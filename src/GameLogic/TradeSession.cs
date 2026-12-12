@@ -227,7 +227,6 @@ public sealed class TradeSession
                 return TradeOpenResult.Failed;
             }
 
-
             if (!await this.Requester.PlayerState.TryAdvanceToAsync(PlayerState.TradeOpened).ConfigureAwait(false)
                 || !await this.Responder.PlayerState.TryAdvanceToAsync(PlayerState.TradeOpened).ConfigureAwait(false))
             {
